@@ -4,7 +4,7 @@ This project is a Python web scraper that collects job listings from the Fake Py
 https://roadmap.sh/projects/job-listings-scraper
 
 ## Project Requirements
-Scrape data from https://realpython.github.io/fake-jobs/
+Scrape data from https://realpython.github.io/fake-jobs/ \
 Extract the following fields for each job posting:
 - Job title
 - Company name
