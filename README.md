@@ -18,3 +18,7 @@ Technologies to Use:
 - Requests – to fetch the webpage
 - Beautiful Soup (bs4) – to parse and navigate HTML
 - CSV module – to save job listings
+
+Requirement:
+Make sure to install these following libraries
+python -m pip install requests beautifulsoup4
